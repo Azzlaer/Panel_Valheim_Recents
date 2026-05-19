@@ -6,6 +6,11 @@ Este proyecto está pensado para usuarios que quieren limpiar la lista de servid
 
 ---
 
+## Captura de pantalla
+
+![Captura 0](https://github.com/Azzlaer/Panel_Valheim_Recents/blob/main/captura001.png?raw=true)
+
+
 ## ¿Qué hace este programa?
 
 El programa abre una ventana gráfica que permite administrar el archivo:
